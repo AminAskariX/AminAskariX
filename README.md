@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <a href="https://AminAskariX.ir"><img src="assets/matrix-persian.gif" width="100%" alt="Amin Askari — PERSIAN ROOTS. DIGITAL FUTURE. — ریشه‌های ایرانی، آینده دیجیتال."></a>
+  <a href="https://AminAskariX.ir"><img src="assets/matrix-persian.svg" width="100%" alt="Amin Askari — PERSIAN ROOTS. DIGITAL FUTURE. — PERSIAN MATRIX"></a>
 </p>
 
 <h3 align="center">Building software. Bridging languages. Designing experiences.</h3>
@@ -71,7 +71,7 @@ Open-source software should be accessible beyond its original language. These fo
 
 <a id="persian"></a>
 
-## `05` / ریشه‌های ایرانی، آینده دیجیتال.
+## `05` / ‏ریشه‌های ایرانی، آینده دیجیتال.‏
 
 <div dir="rtl" align="right">
   <p>من <strong>م. امین عسکری</strong> هستم؛ طراح و برنامه‌نویس وب و علاقه‌مند به توسعه نرم‌افزارهای متن‌باز، مهندسی بومی‌سازی و طراحی رابط‌های کاربری.</p>
@@ -88,6 +88,7 @@ Ideas, bug reports, localization feedback and meaningful open-source contributio
 ---
 
 <p align="center"><code>&gt; session active_</code></p>
-<p align="center"><sub>طراحی و برنامه‌نویسی: م. امین عسکری | <a href="https://AminAskariX.ir">AminAskariX.ir</a></sub></p>
+<p align="center" dir="rtl"><sub>&#x200F;طراحی و برنامه‌نویسی: م. امین عسکری&#x200F; | <a dir="ltr" href="https://AminAskariX.ir">AminAskariX.ir</a></sub></p>
 
-<p align="center"><strong>PERSIAN ROOTS. DIGITAL FUTURE.</strong><br><em>ریشه‌های ایرانی، آینده دیجیتال.</em></p>
+<p align="center" dir="ltr"><strong>PERSIAN ROOTS. DIGITAL FUTURE.</strong></p>
+<p align="center" dir="rtl"><em>&#x200F;ریشه‌های ایرانی، آینده دیجیتال.&#x200F;</em></p>
