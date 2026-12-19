@@ -1,11 +1,11 @@
 <!-- AminAskariX | Persian Roots. Digital Future. -->
 <p align="center">
-  <a href="https://AminAskariX.ir"><img src="assets/matrix-persian.svg" width="100%" alt="M. Amin Askari — Persian Roots. Digital Future. — Persian Matrix"></a>
+  <a href="https://AminAskariX.ir"><img src="assets/matrix-persian.svg?v=24a471818551" width="100%" alt="M. Amin Askari — Persian Roots. Digital Future. — Matrix-inspired code emblem"></a>
 </p>
 
 <h3 align="center">Software engineering · Persian localization · Digital product design</h3>
 <p align="center">
-  <a href="https://AminAskariX.ir">Portfolio</a> · <a href="#selected-projects">Projects</a> · <a href="#open-source-contributions">Contributions</a> · <a href="#persian">فارسی</a>
+  <a href="https://AminAskariX.ir">Portfolio</a> · <a href="#selected-projects">Projects</a> · <a href="#repository-directory">Directory</a> · <a href="#open-source-contributions">Contributions</a> · <a href="#toolset">Toolset</a> · <a href="#persian">فارسی</a>
 </p>
 
 ## `01` / SYSTEM PROFILE
@@ -35,7 +35,7 @@ I develop web applications and tools, and contribute to open source. Recently, I
 <tr>
 <td><a href="https://github.com/AminAskariX/FarsiIntegrity"><strong>FarsiIntegrity</strong></a></td>
 <td>Read-only Persian data auditing, Unicode validation and structured CSV/JSONL diagnostics. <code>Rust</code></td>
-<td>In development</td>
+<td>Early development</td>
 </tr>
 <tr>
 <td><a href="https://github.com/AminAskariX/DanehNegar"><strong>DanehNegar · دانه‌نگار</strong></a></td>
@@ -45,56 +45,56 @@ I develop web applications and tools, and contribute to open source. Recently, I
 <tr>
 <td><a href="https://github.com/AminAskariX/NameGenie"><strong>NameGenie</strong></a></td>
 <td>Local batch file renaming with configurable rules, previews, validation and rollback on failure (best effort). <code>C++</code> <code>Qt</code></td>
-<td><a href="https://github.com/AminAskariX/NameGenie/pull/6">Windows build · PR #6 merged</a></td>
+<td><a href="https://github.com/AminAskariX/NameGenie/releases/tag/v0.2.0-beta.1">v0.2.0-beta.1</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/GitHub-Maintenance-Engine"><strong>GitHub Maintenance Engine</strong></a></td>
+<td>Repository health auditing, development automation and public metadata reporting. <code>Python</code></td>
+<td><a href="https://github.com/AminAskariX/GitHub-Maintenance-Engine/releases/tag/v0.3.0-beta.1">v0.3.0-beta.1</a></td>
 </tr>
 </tbody>
 </table>
 
-<details>
-<summary><strong>More independent projects</strong></summary>
+<a id="repository-directory"></a>
+
+### Repository directory
 
 <table width="100%">
 <thead>
 <tr>
-<th width="195" align="left">Repository</th>
-<th width="650" align="left">Description</th>
+<th width="195" align="left">Category</th>
+<th width="650" align="left">Independent projects</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync">WooCommerce → Perfex Sync</a></td>
-<td>Customer data integration between WooCommerce and Perfex CRM.</td>
+<td>Persian language &amp; data</td>
+<td><a href="https://github.com/AminAskariX/FarsiSpec">FarsiSpec</a> · <a href="https://github.com/AminAskariX/FarsiIntegrity">FarsiIntegrity</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/AminAskariX/dynamic-portfolio-creator">Dynamic Portfolio Creator</a></td>
-<td>Configurable portfolio websites and content management.</td>
+<td>Developer tools</td>
+<td><a href="https://github.com/AminAskariX/NameGenie">NameGenie</a> · <a href="https://github.com/AminAskariX/GitHub-Maintenance-Engine">GitHub Maintenance Engine</a> · <a href="https://github.com/AminAskariX/GitHubCheatSheet-FA">GitHubCheatSheet-FA</a> (Persian Git guide)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/AminAskariX/Veleshkon">Veleshkon</a></td>
-<td>Persian-first web utility for short work breaks.</td>
+<td>Business &amp; coffee</td>
+<td><a href="https://github.com/AminAskariX/DanehNegar">DanehNegar</a> · <a href="https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync">WooCommerce → Perfex Sync</a> (CRM integration)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/AminAskariX/TaskFlow">TaskFlow</a> · <a href="https://github.com/AminAskariX/Noteify">Noteify</a></td>
-<td>Task management and note-taking utilities.</td>
+<td>Web &amp; UI/UX</td>
+<td><a href="https://github.com/AminAskariX/dynamic-portfolio-creator">Dynamic Portfolio Creator</a> (portfolio template) · <a href="https://github.com/AminAskariX/Weather-Wizard">Weather Wizard</a> (WordPress plugin) · <a href="https://github.com/AminAskariX/recipe-book-ui">Recipe Book UI</a> (Persian recipe interface)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/AminAskariX/GitHub-Maintenance-Engine">GitHub Maintenance Engine</a></td>
-<td>Repository health auditing and public metadata reporting.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/AminAskariX/GitHubCheatSheet-FA">GitHubCheatSheet-FA</a></td>
-<td>Persian technical reference for Git and GitHub.</td>
+<td>Productivity &amp; lifestyle</td>
+<td><a href="https://github.com/AminAskariX/TaskFlow">TaskFlow</a> (task management) · <a href="https://github.com/AminAskariX/Noteify">Noteify</a> (notes) · <a href="https://github.com/AminAskariX/Veleshkon">Veleshkon</a> (break-time utility)</td>
 </tr>
 </tbody>
 </table>
-
-</details>
 
 <a id="open-source-contributions"></a>
 
 ## `03` / OPEN-SOURCE CONTRIBUTIONS
 
-I contribute Persian translations, RTL improvements and technical documentation. I keep fork-based work separate from changes accepted by upstream maintainers.
+I contribute Persian translations, RTL improvements and technical documentation. The upstream status below distinguishes merged work from proposals still under review.
 
 <table width="100%">
 <thead>
@@ -107,8 +107,8 @@ I contribute Persian translations, RTL improvements and technical documentation.
 <tbody>
 <tr>
 <td><a href="https://github.com/AminAskariX/ragflow">RAGFlow</a></td>
-<td>Persian UI translations and language integration.</td>
-<td><a href="https://github.com/infiniflow/ragflow/pull/23555">Merged · #23555</a></td>
+<td>Persian UI translations, language integration and RTL direction for shared controls.</td>
+<td><a href="https://github.com/infiniflow/ragflow/pull/23555">Merged · #23555</a><br><a href="https://github.com/infiniflow/ragflow/pull/23610">Open RTL · #23610</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/AminAskariX/dashy">Dashy</a></td>
@@ -130,24 +130,45 @@ I contribute Persian translations, RTL improvements and technical documentation.
 <td>Persian fork and README translation.</td>
 <td><a href="https://github.com/jason5ng32/MyIP/pull/593">Closed, not merged · #593</a></td>
 </tr>
+</tbody>
+</table>
+
+### Forks &amp; community work
+
+<table width="100%">
+<thead>
 <tr>
-<td><a href="https://github.com/AminAskariX/speedtest-tracker">Speedtest Tracker</a></td>
-<td>Persian interface and documentation.</td>
-<td>Community fork</td>
+<th width="195" align="left">Category</th>
+<th width="650" align="left">Repositories &amp; requests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network &amp; server monitoring</td>
+<td><a href="https://github.com/AminAskariX/MyIP">MyIP</a> · <a href="https://github.com/AminAskariX/speedtest-tracker">Speedtest Tracker</a> · <a href="https://github.com/AminAskariX/WatchYourLAN">WatchYourLAN</a> · <a href="https://github.com/AminAskariX/NetAlertX">NetAlertX</a> (<a href="https://github.com/netalertx/NetAlertX/issues/1920">localization request</a>) · <a href="https://github.com/AminAskariX/beszel">Beszel</a> (<a href="https://github.com/henrygd/beszel/issues/3075">language request</a>)</td>
+</tr>
+<tr>
+<td>AI &amp; dashboards</td>
+<td><a href="https://github.com/AminAskariX/ragflow">RAGFlow</a> · <a href="https://github.com/AminAskariX/dashy">Dashy</a></td>
+</tr>
+<tr>
+<td>Applications &amp; hardware</td>
+<td><a href="https://github.com/AminAskariX/cal.diy">cal.diy</a> (scheduling) · <a href="https://github.com/AminAskariX/OpenLogi">OpenLogi</a> (peripheral configuration) · <a href="https://github.com/AminAskariX/romm">RomM</a> (game library management)</td>
+</tr>
+<tr>
+<td>Coffee tools</td>
+<td><a href="https://github.com/AminAskariX/Beanconqueror">Beanconqueror</a> (<a href="https://github.com/graphefruit/Beanconqueror/issues/1221">Persian language request</a>)</td>
+</tr>
+<tr>
+<td>Security reference</td>
+<td><a href="https://github.com/AminAskariX/API-Security">OWASP API Security</a> (reference fork)</td>
 </tr>
 </tbody>
 </table>
 
-<details>
-<summary><strong>Other community forks</strong></summary>
+<sub>Upstream PR statuses checked on 2026-12-19. Fork links do not imply upstream acceptance.</sub>
 
-- [WatchYourLAN](https://github.com/AminAskariX/WatchYourLAN) — network discovery
-- [Beanconqueror](https://github.com/AminAskariX/Beanconqueror) — coffee workflows
-- [RomM](https://github.com/AminAskariX/romm) — game library management
-
-</details>
-
-<sub>Linked PR statuses checked on 2026-12-19.</sub>
+<a id="toolset"></a>
 
 ## `04` / ENGINEERING TOOLSET
 
@@ -199,7 +220,7 @@ I contribute Persian translations, RTL improvements and technical documentation.
 
 For bug reports, suggestions or collaboration, open an issue in the relevant repository.
 
-<p align="center"><a href="https://github.com/AminAskariX?tab=repositories">All repositories</a> · <a href="https://AminAskariX.ir">Personal website</a> · <a href="https://github.com/AminAskariX">GitHub</a></p>
+<p align="center"><a href="https://github.com/AminAskariX?tab=repositories">All repositories</a> · <a href="https://AminAskariX.ir">Personal website</a> · <a href="https://www.linkedin.com/in/aminaskarix/">LinkedIn</a></p>
 
 ---
 
