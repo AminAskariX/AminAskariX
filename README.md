@@ -10,31 +10,31 @@
 
 ## `01` / SYSTEM PROFILE
 
-I'm **M. Amin Askari**, an independent software developer and web designer. I build web applications and developer tools with a focus on Persian-first experiences, accessible interfaces and open-source collaboration.
+I'm **M. Amin Askari**, an independent software developer and digital product designer. I design and develop web applications, desktop utilities and developer tools, with an emphasis on maintainable architecture, data integrity and accessible, human-centered interfaces. I approach localization as an engineering discipline rather than a translation layer.
 
-**Current focus:** Persian localization engineering, Unicode data integrity, desktop utilities, repository automation, Solar Hijri calendars, and coffee-business software.
+**Current focus:** Persian-first software architecture, Unicode validation, locale-aware interfaces and Solar Hijri calendars, safe file operations, repository automation and domain-specific business applications.
 
 <a id="selected-projects"></a>
 
 ## `02` / SELECTED PROJECTS
 
-Selected independent projects spanning localization quality, data integrity and specialized business workflows.
+I develop independent software to address concrete technical and operational problems. My work spans localization validation, data auditing and specialized business workflows; each project is documented according to its scope and development maturity.
 
 | Project | Focus | Stage |
 | :-- | :-- | :-- |
-| [**FarsiSpec**](https://github.com/AminAskariX/FarsiSpec) | Localization checks for catalogs, runtime and browser interfaces · TypeScript | [1.0.0-rc.4 (source)](https://github.com/AminAskariX/FarsiSpec) |
-| [**FarsiIntegrity**](https://github.com/AminAskariX/FarsiIntegrity) | Read-only Persian Unicode, CSV and JSONL auditing · Rust | Early development |
-| [**DanehNegar · دانه‌نگار**](https://github.com/AminAskariX/DanehNegar) | Persian-first coffee workspace for roasters, baristas and cafés · Jalali, RTL, Toman | Community preview (localhost) |
+| [**FarsiSpec**](https://github.com/AminAskariX/FarsiSpec) | Localization regression testing across translation catalogs, application runtime and rendered interfaces · TypeScript | [1.0.0-rc.4 (source)](https://github.com/AminAskariX/FarsiSpec) |
+| [**FarsiIntegrity**](https://github.com/AminAskariX/FarsiIntegrity) | Read-only Unicode integrity auditing, structured CSV/JSONL diagnostics and controlled normalization policies · Rust | Early development |
+| [**DanehNegar · دانه‌نگار**](https://github.com/AminAskariX/DanehNegar) | Integrated coffee operations: inventory, roasting, brewing and sales workflows · RTL, Jalali, Toman | Community preview (localhost) |
 
 <details>
 <summary><strong>More independent projects</strong></summary>
 
 | Repository | Focus |
 | :-- | :-- |
-| [WooCommerce → Perfex Sync](https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync) | WordPress / WooCommerce customer synchronization with Perfex CRM |
-| [Dynamic Portfolio Creator](https://github.com/AminAskariX/dynamic-portfolio-creator) | Customizable portfolio template |
-| [Veleshkon](https://github.com/AminAskariX/Veleshkon) | Persian web app for short breaks |
-| [TaskFlow](https://github.com/AminAskariX/TaskFlow) · [Noteify](https://github.com/AminAskariX/Noteify) · [NameGenie](https://github.com/AminAskariX/NameGenie) | Task management, notes and local C++/Qt batch renaming with preview, rollback and Windows build workflow |
+| [WooCommerce → Perfex Sync](https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync) | Integration layer for WooCommerce customer data and Perfex CRM |
+| [Dynamic Portfolio Creator](https://github.com/AminAskariX/dynamic-portfolio-creator) | Configurable portfolio presentation and content management |
+| [Veleshkon](https://github.com/AminAskariX/Veleshkon) | Persian-first web utility for short work breaks |
+| [TaskFlow](https://github.com/AminAskariX/TaskFlow) · [Noteify](https://github.com/AminAskariX/Noteify) · [NameGenie](https://github.com/AminAskariX/NameGenie) | Task and note management utilities; local C++/Qt batch file renaming with validation, preview, best-effort rollback and Windows build automation |
 
 </details>
 
@@ -42,14 +42,14 @@ Selected independent projects spanning localization quality, data integrity and 
 
 ## `03` / OPEN-SOURCE CONTRIBUTIONS
 
-Persian interfaces, RTL, bilingual documentation and calendar support. Selected public work and proposals:
+I contribute to open-source projects by improving Persian language support, locale integration, RTL compatibility and technical documentation. I distinguish merged upstream contributions from proposals under review and work maintained in my own forks.
 
 | Project | Contribution |
 | :-- | :-- |
-| [Dashy](https://github.com/AminAskariX/dashy) | Persian translations · [merged upstream PR #2466](https://github.com/lissy93/dashy/pull/2466) |
-| [OpenLogi](https://github.com/AminAskariX/OpenLogi) | Persian README · [open upstream PR #2791](https://github.com/AprilNEA/OpenLogi/pull/2791) |
-| [cal.diy](https://github.com/AminAskariX/cal.diy) | Foundational Persian locale and Jalali dates · [draft upstream PR #30692](https://github.com/calcom/cal.diy/pull/30692) |
-| [RAGFlow](https://github.com/AminAskariX/ragflow) | Persian UI translations · [merged upstream PR #23555](https://github.com/infiniflow/ragflow/pull/23555) |
+| [Dashy](https://github.com/AminAskariX/dashy) | Persian interface localization · [merged upstream PR #2466](https://github.com/lissy93/dashy/pull/2466) |
+| [OpenLogi](https://github.com/AminAskariX/OpenLogi) | Persian technical documentation · [open upstream PR #2791](https://github.com/AprilNEA/OpenLogi/pull/2791) |
+| [cal.diy](https://github.com/AminAskariX/cal.diy) | Foundational Persian locale integration and Solar Hijri date display · [draft upstream PR #30692](https://github.com/calcom/cal.diy/pull/30692) |
+| [RAGFlow](https://github.com/AminAskariX/ragflow) | Persian UI translation catalog and language integration · [merged upstream PR #23555](https://github.com/infiniflow/ragflow/pull/23555) |
 | [MyIP](https://github.com/AminAskariX/MyIP) | Persian fork and documentation · [closed README proposal #593](https://github.com/jason5ng32/MyIP/pull/593) |
 | [Speedtest Tracker](https://github.com/AminAskariX/speedtest-tracker) | Persian interface and documentation in community fork |
 
@@ -60,11 +60,11 @@ Persian interfaces, RTL, bilingual documentation and calendar support. Selected 
 - [Beanconqueror](https://github.com/AminAskariX/Beanconqueror) — coffee workflows
 - [RomM](https://github.com/AminAskariX/romm) — game library management
 
-These are community forks or contribution explorations, not original authorship or claims of upstream acceptance.
+I use these community forks to explore localization and domain-specific improvements. They remain distinct from my original projects and do not imply upstream acceptance.
 
 </details>
 
-<sub>PR statuses checked on 2026-12-19; links provide live review details. Localization coverage and release readiness vary by repository. Independent work also includes GitHub Maintenance Engine (repository auditing and public portfolio analytics) and GitHubCheatSheet-FA (Persian Git and GitHub field guide).</sub>
+<sub>PR statuses verified on 2026-12-19; linked repositories remain the source of truth for review and release readiness. I also maintain [GitHub Maintenance Engine](https://github.com/AminAskariX/GitHub-Maintenance-Engine) for repository health auditing and public metadata analytics, and [GitHubCheatSheet-FA](https://github.com/AminAskariX/GitHubCheatSheet-FA), a Persian technical reference for Git and GitHub.</sub>
 
 ## `04` / ENGINEERING TOOLSET
 
@@ -81,13 +81,13 @@ These are community forks or contribution explorations, not original authorship 
 ## `05` / فارسی
 
 <div dir="rtl" align="right">
-  <p>من <strong>م. امین عسکری</strong> هستم؛ طراح و برنامه‌نویس وب با تمرکز بر توسعه نرم‌افزار، ابزارهای متن‌باز و مهندسی بومی‌سازی. هدفم طراحی محصولاتی است که زبان و نیازهای واقعی کاربران را از ابتدا در نظر بگیرند.</p>
-  <p>در کنار طراحی و توسعه وب، روی ابزارهای آزمون بومی‌سازی فارسی، یکپارچگی داده‌ها، تغییر نام گروهی فایل‌ها، خودکارسازی نگهداری مخازن، تقویم هجری شمسی و نرم‌افزارهای تخصصی صنعت قهوه کار می‌کنم.</p>
+  <p>من <strong>م. امین عسکری</strong> هستم؛ توسعه‌دهنده مستقل نرم‌افزار و طراح محصولات دیجیتال. در طراحی و توسعه محصولاتم، معماری قابل نگهداری، یکپارچگی داده‌ها، امنیت، دسترس‌پذیری و کیفیت تجربه کاربری را در کنار نظم و انسجام بصری دنبال می‌کنم. بومی‌سازی را بخشی از معماری نرم‌افزار می‌دانم، نه صرفاً ترجمه رابط کاربری.</p>
+  <p>تمرکز فعلی من بر توسعه ابزارهای اعتبارسنجی بومی‌سازی فارسی، ممیزی داده‌های یونیکد، عملیات ایمن فایل‌ها، خودکارسازی نگهداری مخازن، یکپارچه‌سازی تقویم هجری شمسی و نرم‌افزارهای تخصصی صنعت قهوه است. در مشارکت‌های متن‌باز نیز تلاش می‌کنم پشتیبانی از زبان فارسی و راست‌چین را با رعایت استانداردهای فنی هر پروژه توسعه دهم.</p>
 </div>
 
 ## `06` / CONNECT
 
-Project feedback, bug reports and localization contributions are welcome. Use the relevant repository's issue tracker for technical discussions.
+I welcome technical feedback, reproducible bug reports and collaboration on localization and software quality. For project-specific discussions, please use the relevant repository's issue tracker.
 
 <p align="center"><a href="https://github.com/AminAskariX?tab=repositories">All repositories</a> · <a href="https://AminAskariX.ir">Personal website</a> · <a href="https://github.com/AminAskariX">GitHub</a></p>
 
