@@ -20,21 +20,62 @@ I'm **M. Amin Askari**, an independent software developer and digital product de
 
 I develop independent software to address concrete technical and operational problems. My work spans localization validation, data auditing and specialized business workflows; each project is documented according to its scope and development maturity.
 
-| Project | Focus | Stage |
-| :-- | :-- | :-- |
-| [**FarsiSpec**](https://github.com/AminAskariX/FarsiSpec) | Localization regression testing across translation catalogs, application runtime and rendered interfaces · TypeScript | [1.0.0-rc.4 (source)](https://github.com/AminAskariX/FarsiSpec) |
-| [**FarsiIntegrity**](https://github.com/AminAskariX/FarsiIntegrity) | Read-only Unicode integrity auditing, structured CSV/JSONL diagnostics and controlled normalization policies · Rust | Early development |
-| [**DanehNegar · دانه‌نگار**](https://github.com/AminAskariX/DanehNegar) | Integrated coffee operations: inventory, roasting, brewing and sales workflows · RTL, Jalali, Toman | Community preview (localhost) |
+<table width="100%">
+<thead>
+<tr>
+<th width="23%" align="left">Project</th>
+<th width="55%" align="left">Focus</th>
+<th width="22%" align="left">Stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/AminAskariX/FarsiSpec"><strong>FarsiSpec</strong></a></td>
+<td>Localization regression testing across translation catalogs, application runtime and rendered interfaces · TypeScript</td>
+<td><a href="https://github.com/AminAskariX/FarsiSpec">1.0.0-rc.4 (source)</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/FarsiIntegrity"><strong>FarsiIntegrity</strong></a></td>
+<td>Read-only Unicode integrity auditing, structured CSV/JSONL diagnostics and controlled normalization policies · Rust</td>
+<td>Early development</td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/DanehNegar"><strong>DanehNegar · دانه‌نگار</strong></a></td>
+<td>Integrated coffee operations: inventory, roasting, brewing and sales workflows · RTL, Jalali, Toman</td>
+<td>Community preview (localhost)</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><strong>More independent projects</strong></summary>
 
-| Repository | Focus |
-| :-- | :-- |
-| [WooCommerce → Perfex Sync](https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync) | Integration layer for WooCommerce customer data and Perfex CRM |
-| [Dynamic Portfolio Creator](https://github.com/AminAskariX/dynamic-portfolio-creator) | Configurable portfolio presentation and content management |
-| [Veleshkon](https://github.com/AminAskariX/Veleshkon) | Persian-first web utility for short work breaks |
-| [TaskFlow](https://github.com/AminAskariX/TaskFlow) · [Noteify](https://github.com/AminAskariX/Noteify) · [NameGenie](https://github.com/AminAskariX/NameGenie) | Task and note management utilities; local C++/Qt batch file renaming with validation, preview, best-effort rollback and Windows build automation |
+<table width="100%">
+<thead>
+<tr>
+<th width="28%" align="left">Repository</th>
+<th width="72%" align="left">Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/AminAskariX/wp-woocommerce-to-perfex-sync">WooCommerce → Perfex Sync</a></td>
+<td>Integration layer for WooCommerce customer data and Perfex CRM</td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/dynamic-portfolio-creator">Dynamic Portfolio Creator</a></td>
+<td>Configurable portfolio presentation and content management</td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/Veleshkon">Veleshkon</a></td>
+<td>Persian-first web utility for short work breaks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/TaskFlow">TaskFlow</a> · <a href="https://github.com/AminAskariX/Noteify">Noteify</a> · <a href="https://github.com/AminAskariX/NameGenie">NameGenie</a></td>
+<td>Task and note management utilities; local C++/Qt batch file renaming with validation, preview, best-effort rollback and Windows build automation</td>
+</tr>
+</tbody>
+</table>
 
 </details>
 
@@ -44,14 +85,40 @@ I develop independent software to address concrete technical and operational pro
 
 I contribute to open-source projects by improving Persian language support, locale integration, RTL compatibility and technical documentation. I distinguish merged upstream contributions from proposals under review and work maintained in my own forks.
 
-| Project | Contribution |
-| :-- | :-- |
-| [Dashy](https://github.com/AminAskariX/dashy) | Persian interface localization · [merged upstream PR #2466](https://github.com/lissy93/dashy/pull/2466) |
-| [OpenLogi](https://github.com/AminAskariX/OpenLogi) | Persian technical documentation · [open upstream PR #2791](https://github.com/AprilNEA/OpenLogi/pull/2791) |
-| [cal.diy](https://github.com/AminAskariX/cal.diy) | Foundational Persian locale integration and Solar Hijri date display · [draft upstream PR #30692](https://github.com/calcom/cal.diy/pull/30692) |
-| [RAGFlow](https://github.com/AminAskariX/ragflow) | Persian UI translation catalog and language integration · [merged upstream PR #23555](https://github.com/infiniflow/ragflow/pull/23555) |
-| [MyIP](https://github.com/AminAskariX/MyIP) | Persian fork and documentation · [closed README proposal #593](https://github.com/jason5ng32/MyIP/pull/593) |
-| [Speedtest Tracker](https://github.com/AminAskariX/speedtest-tracker) | Persian interface and documentation in community fork |
+<table width="100%">
+<thead>
+<tr>
+<th width="28%" align="left">Project</th>
+<th width="72%" align="left">Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/AminAskariX/dashy">Dashy</a></td>
+<td>Persian interface localization · <a href="https://github.com/lissy93/dashy/pull/2466">merged upstream PR #2466</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/OpenLogi">OpenLogi</a></td>
+<td>Persian technical documentation · <a href="https://github.com/AprilNEA/OpenLogi/pull/2791">open upstream PR #2791</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/cal.diy">cal.diy</a></td>
+<td>Foundational Persian locale integration and Solar Hijri date display · <a href="https://github.com/calcom/cal.diy/pull/30692">draft upstream PR #30692</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/ragflow">RAGFlow</a></td>
+<td>Persian UI translation catalog and language integration · <a href="https://github.com/infiniflow/ragflow/pull/23555">merged upstream PR #23555</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/MyIP">MyIP</a></td>
+<td>Persian fork and documentation · <a href="https://github.com/jason5ng32/MyIP/pull/593">closed README proposal #593</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AminAskariX/speedtest-tracker">Speedtest Tracker</a></td>
+<td>Persian interface and documentation in community fork</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><strong>Additional community forks and exploration</strong></summary>
@@ -68,13 +135,36 @@ I use these community forks to explore localization and domain-specific improvem
 
 ## `04` / ENGINEERING TOOLSET
 
-| Discipline | Technologies & practices |
-| :-- | :-- |
-| Web engineering | `PHP` `Laravel` `Vue` `JavaScript` `TypeScript` |
-| Systems & data | `Rust` `Node.js` `SQL` `REST APIs` `C++` `Qt` `Python` |
-| Localization | `Unicode` `RTL` `fa-IR` `Jalali` `i18n` |
-| Product design | `UI/UX` `Responsive design` `Design systems` |
-| Quality & collaboration | `Git` `GitHub` `CI/CD` `Testing` `Documentation` |
+<table width="100%">
+<thead>
+<tr>
+<th width="28%" align="left">Discipline</th>
+<th width="72%" align="left">Technologies & practices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web engineering</td>
+<td><code>PHP</code> <code>Laravel</code> <code>Vue</code> <code>JavaScript</code> <code>TypeScript</code></td>
+</tr>
+<tr>
+<td>Systems & data</td>
+<td><code>Rust</code> <code>Node.js</code> <code>SQL</code> <code>REST APIs</code> <code>C++</code> <code>Qt</code> <code>Python</code></td>
+</tr>
+<tr>
+<td>Localization</td>
+<td><code>Unicode</code> <code>RTL</code> <code>fa-IR</code> <code>Jalali</code> <code>i18n</code></td>
+</tr>
+<tr>
+<td>Product design</td>
+<td><code>UI/UX</code> <code>Responsive design</code> <code>Design systems</code></td>
+</tr>
+<tr>
+<td>Quality & collaboration</td>
+<td><code>Git</code> <code>GitHub</code> <code>CI/CD</code> <code>Testing</code> <code>Documentation</code></td>
+</tr>
+</tbody>
+</table>
 
 <a id="persian"></a>
 
