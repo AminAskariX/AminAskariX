@@ -28,33 +28,86 @@
     <rect width="1200" height="380" fill="url(#grid)" id="rect9"/>
     <ellipse cx="936" cy="183" rx="380" ry="260" fill="url(#glow)" id="ellipse9"/>
     <rect width="825" height="380" fill="url(#fade)" id="rect230"/>
-    <g id="matrix-rain" aria-hidden="true" mask="url(#rain-mask)"><rect width="1200" height="380" fill="url(#rain-one)" opacity=".14"/><rect width="1200" height="380" fill="url(#rain-two)" opacity=".065"/></g><circle cx="970" cy="190" r="156" fill="none" stroke="#4c9f79" opacity="0.24" stroke-width="1" id="circle230"/>
-    <circle cx="970" cy="190" r="137" fill="none" stroke="#4c9f79" opacity="0.58" stroke-width="1" id="circle231"/>
-    <circle cx="970" cy="190" r="103" fill="none" stroke="#4c9f79" opacity="0.45" stroke-width="1" id="circle232"/>
-    <circle cx="970" cy="190" r="64" fill="none" stroke="#4c9f79" opacity="0.5" stroke-width="1" id="circle233"/>
-    <polygon points="1063.34,283.34 876.66,283.34 876.66,96.66 1063.34,96.66" fill="none" stroke="#c3a76a" stroke-width="1.2" opacity="0.72" id="polygon233"/>
-    <polygon points="1102.00,190.00 970.00,322.00 838.00,190.00 970.00,58.00" fill="none" stroke="#c3a76a" stroke-width="1.2" opacity="0.72" id="polygon234"/>
-    <polygon points="970.00,52.00 1002.15,112.39 1067.58,92.42 1047.61,157.85 1108.00,190.00 1047.61,222.15 1067.58,287.58 1002.15,267.61 970.00,328.00 937.85,267.61 872.42,287.58 892.39,222.15 832.00,190.00 892.39,157.85 872.42,92.42 937.85,112.39" fill="#0c211a" stroke="#d7bc7c" stroke-width="2" opacity="0.95" id="polygon235"/>
-    <polygon points="970.00,66.00 999.08,119.79 1057.68,102.32 1040.21,160.92 1094.00,190.00 1040.21,219.08 1057.68,277.68 999.08,260.21 970.00,314.00 940.92,260.21 882.32,277.68 899.79,219.08 846.00,190.00 899.79,160.92 882.32,102.32 940.92,119.79" fill="none" stroke="#43c88d" stroke-width="1.1" opacity="0.88" id="polygon236"/>
-    <polygon points="970.00,92.00 992.96,134.57 1039.30,120.70 1025.43,167.04 1068.00,190.00 1025.43,212.96 1039.30,259.30 992.96,245.43 970.00,288.00 947.04,245.43 900.70,259.30 914.57,212.96 872.00,190.00 914.57,167.04 900.70,120.70 947.04,134.57" fill="none" stroke="#b2d8be" stroke-width="0.8" opacity="0.6" id="polygon237"/>
-    <polygon points="970.00,64.00 985.50,113.55 970.00,146.00 954.50,113.55" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon238"/>
-    <circle cx="970.00" cy="43.00" r="2.3" fill="#e2c47f" id="circle238"/>
-    <polygon points="1059.10,100.90 1035.01,146.90 1001.11,158.89 1013.10,124.99" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon239"/>
-    <circle cx="1073.94" cy="86.06" r="2.3" fill="#e2c47f" id="circle239"/>
-    <polygon points="1096.00,190.00 1046.45,205.50 1014.00,190.00 1046.45,174.50" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon240"/>
-    <circle cx="1117.00" cy="190.00" r="2.3" fill="#e2c47f" id="circle240"/>
-    <polygon points="1059.10,279.10 1013.10,255.01 1001.11,221.11 1035.01,233.10" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon241"/>
-    <circle cx="1073.94" cy="293.94" r="2.3" fill="#e2c47f" id="circle241"/>
-    <polygon points="970.00,316.00 954.50,266.45 970.00,234.00 985.50,266.45" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon242"/>
-    <circle cx="970.00" cy="337.00" r="2.3" fill="#e2c47f" id="circle242"/>
-    <polygon points="880.90,279.10 904.99,233.10 938.89,221.11 926.90,255.01" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon243"/>
-    <circle cx="866.06" cy="293.94" r="2.3" fill="#e2c47f" id="circle243"/>
-    <polygon points="844.00,190.00 893.55,174.50 926.00,190.00 893.55,205.50" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon244"/>
-    <circle cx="823.00" cy="190.00" r="2.3" fill="#e2c47f" id="circle244"/>
-    <polygon points="880.90,100.90 926.90,124.99 938.89,158.89 904.99,146.90" fill="none" stroke="#43c88d" stroke-width="0.9" opacity="0.8" id="polygon245"/>
-    <circle cx="866.06" cy="86.06" r="2.3" fill="#e2c47f" id="circle245"/>
-    <polygon points="970.00,140.00 983.01,158.59 1005.36,154.64 1001.41,176.99 1020.00,190.00 1001.41,203.01 1005.36,225.36 983.01,221.41 970.00,240.00 956.99,221.41 934.64,225.36 938.59,203.01 920.00,190.00 938.59,176.99 934.64,154.64 956.99,158.59" fill="#0a1a14" stroke="#e1c582" stroke-width="1.4" opacity="1" id="polygon246"/>
-    <path d="M944 178l-12 12 12 12m52-24 12 12-12 12m-17-35-18 46" fill="none" stroke="#b7ffd5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="path246"/>
+    <g id="matrix-rain" aria-hidden="true" mask="url(#rain-mask)"><rect width="1200" height="380" fill="url(#rain-one)" opacity=".14"/><rect width="1200" height="380" fill="url(#rain-two)" opacity=".065"/></g>
+    <!-- Persian octagram / code emblem: isolated from the rest of the V4 artwork. -->
+    <g id="persian-code-emblem" transform="translate(970 190)" aria-hidden="true">
+      <defs>
+        <clipPath id="emblem-star-clip"><polygon points="0,-138 40.42,-97.58 97.58,-97.58 97.58,-40.42 138,0 97.58,40.42 97.58,97.58 40.42,97.58 0,138 -40.42,97.58 -97.58,97.58 -97.58,40.42 -138,0 -97.58,-40.42 -97.58,-97.58 -40.42,-97.58"/></clipPath>
+        <radialGradient id="emblem-fill">
+          <stop stop-color="#153c2c"/>
+          <stop offset="1" stop-color="#091a14"/>
+        </radialGradient>
+      </defs>
+      <style>@media(prefers-reduced-motion:reduce){#matrix-rosette-rain{display:none}}</style>
+      <circle r="156" fill="none" stroke="#4c9f79" stroke-width="1" opacity=".24"/>
+      <circle r="149" fill="none" stroke="#4c9f79" stroke-width="1" stroke-dasharray="3 8" opacity=".42"/>
+      <polygon points="0,-138 40.42,-97.58 97.58,-97.58 97.58,-40.42 138,0 97.58,40.42 97.58,97.58 40.42,97.58 0,138 -40.42,97.58 -97.58,97.58 -97.58,40.42 -138,0 -97.58,-40.42 -97.58,-97.58 -40.42,-97.58" fill="url(#emblem-fill)" stroke="#d7bc7c" stroke-width="1.9" stroke-linejoin="miter"/>
+      <g clip-path="url(#emblem-star-clip)" id="matrix-rosette-rain">
+        <rect x="-138" y="-138" width="276" height="276" fill="url(#rain-one)" opacity=".32"/>
+        <rect x="-138" y="-138" width="276" height="276" fill="url(#rain-two)" opacity=".10"/>
+      </g>
+      <polygon points="0,-116 33.98,-82.02 82.02,-82.02 82.02,-33.98 116,0 82.02,33.98 82.02,82.02 33.98,82.02 0,116 -33.98,82.02 -82.02,82.02 -82.02,33.98 -116,0 -82.02,-33.98 -82.02,-82.02 -33.98,-82.02" fill="none" stroke="#54b887" stroke-width="1.25" opacity=".86" stroke-linejoin="miter"/>
+      <g fill="none" stroke="#83a98e" stroke-width=".75" opacity=".37">
+        <path d="M0 -138L97.58 -97.58 138 0 97.58 97.58 0 138 -97.58 97.58 -138 0 -97.58 -97.58Z"/>
+        <polygon points="34.44,-83.15 83.15,-34.44 83.15,34.44 34.44,83.15 -34.44,83.15 -83.15,34.44 -83.15,-34.44 -34.44,-83.15"/>
+      </g>
+      <g>
+        <g transform="rotate(0)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(45)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(90)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(135)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(180)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(225)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(270)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+        <g transform="rotate(315)">
+          <path d="M0 -126v17l9 9v8" fill="none" stroke="#50ca91" stroke-width="1.25" opacity=".82"/>
+          <circle cx="9" cy="-90" r="1.8" fill="#8ef0ad"/>
+          <path d="M-19 -111l-7 7h-5" fill="none" stroke="#74a78b" stroke-width=".85" opacity=".65"/>
+          <circle cy="-149" r="2.15" fill="#d7bc7c"/>
+        </g>
+      </g>
+      <polygon points="28.32,-68.37 68.37,-28.32 68.37,28.32 28.32,68.37 -28.32,68.37 -68.37,28.32 -68.37,-28.32 -28.32,-68.37" fill="#081811" stroke="#bca76b" stroke-width="1.2"/>
+      <polygon points="25.64,-61.9 61.9,-25.64 61.9,25.64 25.64,61.9 -25.64,61.9 -61.9,25.64 -61.9,-25.64 -25.64,-61.9" fill="none" stroke="#40b47f" stroke-opacity=".62" stroke-width="1"/>
+      <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M-25 -22L-49 0 -25 22 M25 -22L49 0 25 22 M13 -31L-13 31" stroke="#42eb91" stroke-width="12" opacity=".11"/>
+        <path d="M-25 -22L-49 0 -25 22 M25 -22L49 0 25 22 M13 -31L-13 31" stroke="#c6ffdd" stroke-width="4.8"/>
+      </g>
+    </g>
     <path d="M32 63V31h32 M1136 31h32v32 M32 317v32h32 M1136 349h32v-32" fill="none" stroke="#c6a567" stroke-width="1.6" opacity=".8" id="path247"/>
     <path d="M56 92H103 M56 288H677" stroke="#44765c" stroke-width="1" opacity=".72" id="path248"/>
     <circle cx="61" cy="54" r="3" fill="#70efaa" id="circle248"/>
