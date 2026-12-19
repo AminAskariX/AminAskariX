@@ -10,22 +10,22 @@
 
 ## `01` / SYSTEM PROFILE
 
-I'm **M. Amin Askari**, an independent software developer and digital product designer. I design and develop web applications, desktop utilities and developer tools, with an emphasis on maintainable architecture, data integrity and accessible, human-centered interfaces. I approach localization as an engineering discipline rather than a translation layer.
+I'm **M. Amin Askari**. I work on web development, UI/UX and open-source software. Much of my recent work has been on Persian localization, developer tools and software for coffee businesses.
 
-**Current focus:** Persian-first software architecture, Unicode validation, locale-aware interfaces and Solar Hijri calendars, safe file operations, repository automation and domain-specific business applications.
+I care about how software looks, how it works and how easy it is to maintain. For Persian users, that also means getting RTL layouts, text handling and dates right.
 
 <a id="selected-projects"></a>
 
 ## `02` / SELECTED PROJECTS
 
-I develop independent software to address concrete technical and operational problems. My work spans localization validation, data auditing and specialized business workflows; each project is documented according to its scope and development maturity.
+A selection of my own projects and their current development status.
 
 <table width="100%">
 <thead>
 <tr>
-<th width="23%" align="left">Project</th>
-<th width="55%" align="left">Focus</th>
-<th width="22%" align="left">Stage</th>
+<th width="23%" align="left">Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="55%" align="left">Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="22%" align="left">Stage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
 </tr>
 </thead>
 <tbody>
@@ -53,8 +53,8 @@ I develop independent software to address concrete technical and operational pro
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Repository</th>
-<th width="72%" align="left">Focus</th>
+<th width="28%" align="left">Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="72%" align="left">Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
 </tr>
 </thead>
 <tbody>
@@ -83,13 +83,13 @@ I develop independent software to address concrete technical and operational pro
 
 ## `03` / OPEN-SOURCE CONTRIBUTIONS
 
-I contribute to open-source projects by improving Persian language support, locale integration, RTL compatibility and technical documentation. I distinguish merged upstream contributions from proposals under review and work maintained in my own forks.
+I contribute Persian translations, RTL improvements and documentation to open-source projects. The links below show which changes have been submitted or merged.
 
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Project</th>
-<th width="72%" align="left">Contribution</th>
+<th width="28%" align="left">Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="72%" align="left">Contribution&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
 </tr>
 </thead>
 <tbody>
@@ -127,7 +127,7 @@ I contribute to open-source projects by improving Persian language support, loca
 - [Beanconqueror](https://github.com/AminAskariX/Beanconqueror) — coffee workflows
 - [RomM](https://github.com/AminAskariX/romm) — game library management
 
-I use these community forks to explore localization and domain-specific improvements. They remain distinct from my original projects and do not imply upstream acceptance.
+Other projects I've forked or explored for potential contributions.
 
 </details>
 
@@ -138,8 +138,8 @@ I use these community forks to explore localization and domain-specific improvem
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Discipline</th>
-<th width="72%" align="left">Technologies & practices</th>
+<th width="28%" align="left">Discipline&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="72%" align="left">Technologies & practices&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
 </tr>
 </thead>
 <tbody>
@@ -171,13 +171,13 @@ I use these community forks to explore localization and domain-specific improvem
 ## `05` / فارسی
 
 <div dir="rtl" align="right">
-  <p>من <strong>م. امین عسکری</strong> هستم؛ توسعه‌دهنده مستقل نرم‌افزار و طراح محصولات دیجیتال. در طراحی و توسعه محصولاتم، معماری قابل نگهداری، یکپارچگی داده‌ها، امنیت، دسترس‌پذیری و کیفیت تجربه کاربری را در کنار نظم و انسجام بصری دنبال می‌کنم. بومی‌سازی را بخشی از معماری نرم‌افزار می‌دانم، نه صرفاً ترجمه رابط کاربری.</p>
-  <p>تمرکز فعلی من بر توسعه ابزارهای اعتبارسنجی بومی‌سازی فارسی، ممیزی داده‌های یونیکد، عملیات ایمن فایل‌ها، خودکارسازی نگهداری مخازن، یکپارچه‌سازی تقویم هجری شمسی و نرم‌افزارهای تخصصی صنعت قهوه است. در مشارکت‌های متن‌باز نیز تلاش می‌کنم پشتیبانی از زبان فارسی و راست‌چین را با رعایت استانداردهای فنی هر پروژه توسعه دهم.</p>
+  <p>من <strong>م. امین عسکری</strong> هستم. در زمینه طراحی و توسعه وب، طراحی رابط و تجربه کاربری و توسعه نرم‌افزار فعالیت می‌کنم. به پروژه‌های متن‌باز علاقه دارم و بخشی از وقتم را صرف توسعه ابزارهای شخصی و فارسی‌سازی نرم‌افزارها می‌کنم.</p>
+  <p>در طراحی نرم‌افزار، ظاهر و نظم بصری به اندازه عملکرد و کیفیت کد برایم اهمیت دارند. این روزها بیشتر روی ابزارهای توسعه‌دهندگان، پشتیبانی فنی از زبان فارسی و نرم‌افزارهای صنعت قهوه کار می‌کنم.</p>
 </div>
 
 ## `06` / CONNECT
 
-I welcome technical feedback, reproducible bug reports and collaboration on localization and software quality. For project-specific discussions, please use the relevant repository's issue tracker.
+If you find a bug, have a suggestion or want to contribute, feel free to open an issue in the relevant repository.
 
 <p align="center"><a href="https://github.com/AminAskariX?tab=repositories">All repositories</a> · <a href="https://AminAskariX.ir">Personal website</a> · <a href="https://github.com/AminAskariX">GitHub</a></p>
 
