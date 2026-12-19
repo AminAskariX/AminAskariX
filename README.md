@@ -1,5 +1,5 @@
 <!--
-  AMINASKARIX / PERSIAN MATRIX
+  AMINASKARIX / PERSIAN EDITORIAL
   M. Amin Askari | AminAskariX.ir
   PERSIAN ROOTS. DIGITAL FUTURE.
 -->
@@ -9,14 +9,14 @@
 </p>
 
 <h1 align="center">M. Amin Askari | محمدامین عسکری</h1>
-<p align="center">Software engineering · Product design · Persian localization</p>
+<p align="center"><strong>Software engineering · Product design · Persian localization</strong></p>
 <p align="center"><a href="https://AminAskariX.ir">Portfolio</a> · <a href="#selected-projects">Projects</a> · <a href="#community">Contributions</a> · <a href="#persian">فارسی</a></p>
 
 ---
 
-## `01` / SYSTEM PROFILE
+## 01 — About
 
-I'm **M. Amin Askari**, a software developer and web designer focused on practical web applications, developer tooling, Persian localization and thoughtfully designed interfaces.
+I'm **M. Amin Askari**, an independent software developer and product designer. I build practical applications, developer tools and Persian-first experiences where visual precision and engineering quality matter equally.
 
 My work connects software engineering with the needs of Persian-speaking users: reliable data, accessible RTL interfaces, Solar Hijri calendars, Unicode correctness, and clear bilingual documentation. I build independent products and contribute improvements to existing community projects.
 
@@ -24,7 +24,7 @@ My work connects software engineering with the needs of Persian-speaking users: 
 
 <a id="selected-projects"></a>
 
-## `02` / SELECTED ENGINEERING PROJECTS
+## 02 — Selected projects
 
 ### [DanehNegar · دانه‌نگار](https://github.com/AminAskariX/DanehNegar)
 **Persian-first coffee operations**
@@ -35,6 +35,13 @@ Roast and brew analysis, sensory and water labs, traceable inventory, recipe-dri
 
 [Explore repository](https://github.com/AminAskariX/DanehNegar) · [CI & tests](https://github.com/AminAskariX/DanehNegar/actions)  
 <sub>Active development · Persian-first · RTL · Jalali</sub>
+
+### [NameGenie](https://github.com/AminAskariX/NameGenie)
+**File organization & renaming**
+
+A file-renaming utility under active development, focused on practical organization workflows.
+
+[Explore repository](https://github.com/AminAskariX/NameGenie) · [Releases](https://github.com/AminAskariX/NameGenie/releases)
 
 ### [FarsiSpec](https://github.com/AminAskariX/FarsiSpec)
 **Localization engineering & quality assurance**
@@ -68,7 +75,6 @@ Unicode analysis, identification of Persian text-quality issues, and tooling for
 ### Web experiences
 
 - [**Dynamic Portfolio Creator**](https://github.com/AminAskariX/dynamic-portfolio-creator) — responsive portfolio with light and dark interfaces.
-- [**NameGenie**](https://github.com/AminAskariX/NameGenie) — file-renaming utility under active development.
 - [**Recipe Book UI**](https://github.com/AminAskariX/recipe-book-ui) — recipe-oriented interface design.
 - [**Weather Wizard**](https://github.com/AminAskariX/Weather-Wizard) — weather-focused web project.
 - [**Veleshkon**](https://github.com/AminAskariX/Veleshkon) — independent software project; details in the repository.
@@ -77,7 +83,7 @@ Unicode analysis, identification of Persian text-quality issues, and tooling for
 
 <a id="community"></a>
 
-## `03` / PERSIAN LOCALIZATION & COMMUNITY
+## 03 — Localization & community
 
 I work on Persian-language accessibility in existing open-source projects: translations, RTL layouts, calendar support, documentation and locale-specific technical quality. The repositories below are community forks or contribution work, not claims of original authorship.
 
@@ -109,7 +115,7 @@ I work on Persian-language accessibility in existing open-source projects: trans
 
 <a id="toolset"></a>
 
-## `04` / ENGINEERING TOOLSET
+## 04 — Engineering toolkit
 
 **01 · Web engineering**  
 `PHP` `Laravel` `JavaScript` `TypeScript` `Vue` `Inertia` `HTML` `CSS`
@@ -126,11 +132,11 @@ I work on Persian-language accessibility in existing open-source projects: trans
 **05 · Persian engineering**  
 `fa-IR` `RTL` `Jalali` `Text normalization` `Localization QA`
 
-## `05` / DESIGN & ENGINEERING PRINCIPLES
+## 05 — Design philosophy
 
 **Precision. Beauty. Functionality.**
 
-My design approach balances visual order, distinctive identity and practical usability. I favor coherent design systems, deliberate typography, geometric composition and purposeful interaction over generic templates or decorative effects. Accessibility, mobile-first layouts and native RTL support are part of the design process.
+I approach visual order, beauty and usability as equally important design requirements. Coherent design systems, precise alignment, expressive typography and purposeful geometry give each product its own identity. My Human-Centered UI/UX Protocol (HCUP) favors meaningful detail over generic decoration, with mobile-first layouts, accessible interactions and native RTL support.
 
 - Build useful, maintainable software with clear boundaries between features and verified results.
 - Treat multilingual interfaces and text integrity as engineering requirements, not cosmetic additions.
@@ -140,17 +146,17 @@ My design approach balances visual order, distinctive identity and practical usa
 
 <a id="persian"></a>
 
-## `06` / ‏درباره من
+## 06 — ‏درباره من
 
 <div dir="rtl" align="right">
   <p>من <strong>م. امین عسکری</strong> هستم؛ طراح و برنامه‌نویس وب با تمرکز بر توسعه نرم‌افزار، ابزارهای توسعه‌دهندگان، طراحی رابط و تجربه کاربری و مهندسی بومی‌سازی فارسی.</p>
-  <p>در طراحی رابط کاربری، نظم بصری، زیبایی، تناسبات هندسی و کاربردپذیری را در کنار دقت مهندسی دنبال می‌کنم. طراحی باید هویت مستقل، تایپوگرافی منسجم و تجربه کاربری هدفمند داشته باشد.</p>
+  <p>در طراحی رابط کاربری، نظم بصری، زیبایی، تناسبات هندسی و کاربردپذیری را در کنار دقت مهندسی دنبال می‌کنم. زیبایی و نظم بصری، تجربه کاربری و عملکرد برای من معیارهایی هم‌ارزش‌اند. طراحی باید هویت مستقل، تایپوگرافی منسجم، ترکیب‌بندی دقیق و تجربه کاربری هدفمند داشته باشد؛ بدون قربانی‌کردن خلاقیت به نام مینیمالیسم.</p>
   <p>در پروژه‌های مستقل خود، از <strong>دانه‌نگار</strong> برای مدیریت تخصصی قهوه و عملیات کافه تا <strong>FarsiSpec</strong> و <strong>FarsiIntegrity</strong> برای کیفیت بومی‌سازی و یکپارچگی متن فارسی، تلاش می‌کنم مسائل واقعی را با راهکارهای کاربردی و قابل نگهداری حل کنم.</p>
   <p>بخش دیگری از فعالیت من به مشارکت در پروژه‌های متن‌باز، ترجمه و مستندسازی فارسی، پشتیبانی از راست‌چین، تاریخ هجری شمسی و بهبود تجربه فارسی‌زبانان اختصاص دارد. در معرفی پروژه‌ها میان توسعه مستقل، فورک، مشارکت در پروژه اصلی و انتشار پایدار تمایز قائل هستم.</p>
   <p>برای مشاهده نمونه‌کارها و ارتباط: <a dir="ltr" href="https://AminAskariX.ir">AminAskariX.ir</a></p>
 </div>
 
-## `07` / CONNECT
+## 07 — Contact
 
 Ideas, technical feedback and meaningful contributions are welcome. For project-specific questions, use the relevant repository's issue tracker and follow its contribution guidelines.
 
