@@ -10,7 +10,7 @@
 
 ## `01` / SYSTEM PROFILE
 
-I'm **M. Amin Askari**. I work on web development, UI/UX and open-source software. Much of my recent work has been on Persian localization, developer tools and software for coffee businesses.
+I'm **M. Amin Askari**. I work on web development, UI/UX and open-source software. My background also includes IT and network engineering (Microsoft, Cisco and MikroTik). Much of my recent work has been on Persian localization, developer tools and software for coffee businesses.
 
 I care about how software looks, how it works and how easy it is to maintain. For Persian users, that also means getting RTL layouts, text handling and dates right.
 
@@ -23,9 +23,9 @@ A selection of my own projects and their current development status.
 <table width="100%">
 <thead>
 <tr>
-<th width="23%" align="left">Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-<th width="55%" align="left">Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-<th width="22%" align="left">Stage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="23%" align="left">Project</th>
+<th width="55%" align="left">Focus</th>
+<th width="22%" align="left">Stage</th>
 </tr>
 </thead>
 <tbody>
@@ -53,8 +53,8 @@ A selection of my own projects and their current development status.
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-<th width="72%" align="left">Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="28%" align="left">Repository</th>
+<th width="72%" align="left">Focus</th>
 </tr>
 </thead>
 <tbody>
@@ -88,8 +88,8 @@ I contribute Persian translations, RTL improvements and documentation to open-so
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-<th width="72%" align="left">Contribution&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="28%" align="left">Project</th>
+<th width="72%" align="left">Contribution</th>
 </tr>
 </thead>
 <tbody>
@@ -138,8 +138,8 @@ Other projects I've forked or explored for potential contributions.
 <table width="100%">
 <thead>
 <tr>
-<th width="28%" align="left">Discipline&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-<th width="72%" align="left">Technologies & practices&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="28%" align="left">Discipline</th>
+<th width="72%" align="left">Technologies & practices</th>
 </tr>
 </thead>
 <tbody>
@@ -171,7 +171,7 @@ Other projects I've forked or explored for potential contributions.
 ## `05` / فارسی
 
 <div dir="rtl" align="right">
-  <p>من <strong>م. امین عسکری</strong> هستم. در زمینه طراحی و توسعه وب، طراحی رابط و تجربه کاربری و توسعه نرم‌افزار فعالیت می‌کنم. به پروژه‌های متن‌باز علاقه دارم و بخشی از وقتم را صرف توسعه ابزارهای شخصی و فارسی‌سازی نرم‌افزارها می‌کنم.</p>
+  <p>من <strong>م. امین عسکری</strong> هستم. در زمینه طراحی و توسعه وب، طراحی رابط و تجربه کاربری و توسعه نرم‌افزار فعالیت می‌کنم. در زمینه مهندسی IT و شبکه (مایکروسافت، سیسکو و میکروتیک) هم سابقه دارم. به پروژه‌های متن‌باز علاقه دارم و بخشی از وقتم را صرف توسعه ابزارهای شخصی و فارسی‌سازی نرم‌افزارها می‌کنم.</p>
   <p>در طراحی نرم‌افزار، ظاهر و نظم بصری به اندازه عملکرد و کیفیت کد برایم اهمیت دارند. این روزها بیشتر روی ابزارهای توسعه‌دهندگان، پشتیبانی فنی از زبان فارسی و نرم‌افزارهای صنعت قهوه کار می‌کنم.</p>
 </div>
 
