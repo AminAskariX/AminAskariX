@@ -5,7 +5,7 @@
 
 <h3 align="center">Software engineering · Persian localization · Digital product design</h3>
 <p align="center">
-  <a href="https://AminAskariX.ir">Portfolio</a> · <a href="#selected-projects">Projects</a> · <a href="#repository-directory">Directory</a> · <a href="#open-source-contributions">Contributions</a> · <a href="#toolset">Toolset</a> · <a href="#persian">فارسی</a>
+  <a href="https://AminAskariX.ir">Portfolio</a> · <a href="#02--selected-projects">Projects</a> · <a href="#repository-directory">Directory</a> · <a href="#03--open-source-contributions">Contributions</a> · <a href="#04--engineering-toolset">Toolset</a> · <a href="#05--فارسی">فارسی</a>
 </p>
 
 ## `01` / SYSTEM PROFILE
@@ -54,8 +54,6 @@ I develop web applications and tools, and contribute to open source. Recently, I
 </tr>
 </tbody>
 </table>
-
-<a id="repository-directory"></a>
 
 ### Repository directory
 
@@ -167,8 +165,6 @@ I contribute Persian translations, RTL improvements and technical documentation.
 </table>
 
 <sub>Upstream PR statuses checked on 2026-12-19. Fork links do not imply upstream acceptance.</sub>
-
-<a id="toolset"></a>
 
 ## `04` / ENGINEERING TOOLSET
 
